@@ -40,19 +40,19 @@
 // House 1 Files
 #define H1_METER_OUT=outputs/meter_data1.csv
 #define H1_DEMAND_IN=inputs/house_profile_1.csv
-#define H1_WATER_IN=inputs/water_draw.csv
+#define H1_WATER_IN=inputs/water_draw_1.csv
 #define H1_WH_OUT=outputs/water_heater1.csv
 
 // House 2 Files
 #define H2_METER_OUT=outputs/meter_data2.csv
 #define H2_DEMAND_IN=inputs/house_profile_2.csv
-#define H2_WATER_IN=inputs/water_draw.csv
+#define H2_WATER_IN=inputs/water_draw_2.csv
 #define H2_WH_OUT=outputs/water_heater2.csv
 
 // House 3 Files
 #define H3_METER_OUT=outputs/meter_data3.csv
 #define H3_DEMAND_IN=inputs/house_profile_3.csv
-#define H3_WATER_IN=inputs/water_draw.csv
+#define H3_WATER_IN=inputs/water_draw_3.csv
 #define H3_WH_OUT=outputs/water_heater3.csv
 
 // Transformer File
