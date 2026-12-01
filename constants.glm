@@ -3,7 +3,7 @@
 // P_FRAC: The fraction of the load that behaves as constant power (independent of voltage).
 // I_FRAC: The fraction of the load that behaves as constant current (scales linearly with voltage).
 // Z_FRAC: The fraction of the load that behaves as constant impedance (scales with the square of voltage).
-// PF_VAL: The power factor applied to the load (set to 0.95 lagging for all cases)[cite: 8].
+// PF_VAL: The power factor applied to the load (set to 0.95 lagging for all cases).
 
 #define PF_VAL=0.95
 
@@ -22,7 +22,7 @@
 //#define I_FRAC=0.0
 //#define Z_FRAC=1.0
 
-// --- CASE 4: Mixed (40% Impedance, 30% Current, 30% Power)[cite: 8] ---
+// --- CASE 4: Mixed (40% Impedance, 30% Current, 30% Power) ---
 //#define P_FRAC=0.3
 //#define I_FRAC=0.3
 //#define Z_FRAC=0.4
