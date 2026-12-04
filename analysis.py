@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 # ---------- Read CSV files ----------
 house_profile_1 = pd.read_csv("inputs/house_profile_1.csv", comment='#', header=None)
-water_draw = pd.read_csv("inputs/water_draw.csv", comment='#', header=None)
+water_draw = pd.read_csv("inputs/water_draw1.csv", comment='#', header=None)
 meter_data1 = pd.read_csv("outputs/meter_data1.csv", comment='#', header=None)
 water_heater1 = pd.read_csv("outputs/water_heater1.csv", comment='#', header=None)
 
