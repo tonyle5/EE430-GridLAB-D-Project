@@ -164,7 +164,7 @@ def save_case1_plots_and_tables(c1):
         f"Diversity Factor (S_non_coinc / S_coinc): {non_coinc_s / c1['s_coinc_kva'].max():.3f}"
     )
     print(f"Peak Transformer Loss: {c1['p_loss_w'].max():.2f} W (Mean: {c1['p_loss_w'].mean():.2f} W)")
-    peak_df.to_csv(OUT_ROOT / "task2_individual_vs_coincident.csv", index=False)
+    # peak_df.to_csv(OUT_ROOT / "task2_individual_vs_coincident.csv", index=False)
 
     # --- Plot 1: Individual House Demand & Combined Coincident Demand ---
     fig, axes = plt.subplots(2, 1, figsize=(10, 6.5), sharex=True)
@@ -331,7 +331,7 @@ def main():
     zip_df = pd.DataFrame(zip_rows)
     print("\n=== TABLE: 4-CASE ZIP COMPARISON (400 kVA BASELINE) ===")
     print(zip_df.to_string(index=False))
-    zip_df.to_csv(OUT_ROOT / "task2_zip_comparison.csv", index=False)
+    # zip_df.to_csv(OUT_ROOT / "task2_zip_comparison.csv", index=False)
 
     c1_key = "Case 1: Constant Power"
     if c1_key in results:
@@ -339,7 +339,8 @@ def main():
     if len(results) >= 2 and c1_key in results:
         save_zip_comparison_plot(results, c1_key)
 
-    print(f"\nSaved figures to {FIG_DIR} and summary CSVs to {OUT_ROOT}.")
+    # print(f"\nSaved figures to {FIG_DIR} and summary CSVs to {OUT_ROOT}.")
+    print(f"\nSaved figures to {FIG_DIR}.")
 
 
 if __name__ == "__main__":
