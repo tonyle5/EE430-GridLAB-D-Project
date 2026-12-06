@@ -1,0 +1,6 @@
+#define OUT_DIR=outputs/case3_Z
+#define P_FRAC=0.0
+#define I_FRAC=0.0
+#define Z_FRAC=1.0
+
+#include "main.glm";

@@ -7,25 +7,19 @@
 
 #define PF_VAL=0.95
 
-// --- CASE 1: Constant Power ---
+// Failsafe defaults (Case 1: Constant Power) if not set by a wrapper file
+#ifndef P_FRAC
 #define P_FRAC=1.0
+#endif
+#ifndef I_FRAC
 #define I_FRAC=0.0
+#endif
+#ifndef Z_FRAC
 #define Z_FRAC=0.0
-
-// --- CASE 2: Constant Current ---
-//#define P_FRAC=0.0
-//#define I_FRAC=1.0
-//#define Z_FRAC=0.0
-
-// --- CASE 3: Constant Impedance ---
-//#define P_FRAC=0.0
-//#define I_FRAC=0.0
-//#define Z_FRAC=1.0
-
-// --- CASE 4: Mixed (40% Impedance, 30% Current, 30% Power) ---
-//#define P_FRAC=0.3
-//#define I_FRAC=0.3
-//#define Z_FRAC=0.4
+#endif
+#ifndef OUT_DIR
+#define OUT_DIR=outputs/case1_P
+#endif
 
 // --- WATER HEATER CONFIGURATION ---
 #define WH_LOCATION=INSIDE  // Indoor location
@@ -38,22 +32,22 @@
 
 // --- FILE PATH CONFIGURATIONS ---
 // House 1 Files
-#define H1_METER_OUT=outputs/meter_data1.csv
+#define H1_METER_OUT=${OUT_DIR}/meter_data1.csv
 #define H1_DEMAND_IN=inputs/house_profile_1.csv
 #define H1_WATER_IN=inputs/water_draw_1.csv
-#define H1_WH_OUT=outputs/water_heater1.csv
+#define H1_WH_OUT=${OUT_DIR}/water_heater1.csv
 
 // House 2 Files
-#define H2_METER_OUT=outputs/meter_data2.csv
+#define H2_METER_OUT=${OUT_DIR}/meter_data2.csv
 #define H2_DEMAND_IN=inputs/house_profile_2.csv
 #define H2_WATER_IN=inputs/water_draw_2.csv
-#define H2_WH_OUT=outputs/water_heater2.csv
+#define H2_WH_OUT=${OUT_DIR}/water_heater2.csv
 
 // House 3 Files
-#define H3_METER_OUT=outputs/meter_data3.csv
+#define H3_METER_OUT=${OUT_DIR}/meter_data3.csv
 #define H3_DEMAND_IN=inputs/house_profile_3.csv
 #define H3_WATER_IN=inputs/water_draw_3.csv
-#define H3_WH_OUT=outputs/water_heater3.csv
+#define H3_WH_OUT=${OUT_DIR}/water_heater3.csv
 
 // Transformer File
-#define DISTRIBUTION_XFMR_OUT=outputs/distribution_xfmr_data.csv
+#define DISTRIBUTION_XFMR_OUT=${OUT_DIR}/distribution_xfmr_data.csv
