@@ -25,6 +25,8 @@ clock {
 // Load centralized parameters (ZIP, water heater specs, file paths, units)
 #include "constants.glm";
 
+#print ZIP Fractions -> Z: ${Z_FRAC}, I: ${I_FRAC}, P: ${P_FRAC};
+
 // Connect the shared distribution transformer and secondary node to Node 4
 #include "distribution_xfmr.glm";
 
