@@ -1,0 +1,8 @@
+#define OUT_DIR=outputs/new_transformer/case2_I
+#define P_FRAC=0.0
+#define I_FRAC=1.0
+#define Z_FRAC=0.0
+
+#define NEW_TRANSFORMER=1.0
+
+#include "main.glm";

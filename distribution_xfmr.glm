@@ -1,5 +1,7 @@
+#ifndef NEW_TRANSFORMER
+
 object transformer_configuration {
-    name PoleTop;
+    name dist_xfmr;
     connect_type SINGLE_PHASE_CENTER_TAPPED;
     power_rating 400;
     powerC_rating 400;
@@ -8,6 +10,23 @@ object transformer_configuration {
     resistance 0.01;
     reactance 0.06;
 }
+
+
+#else
+
+object transformer_configuration {
+    name dist_xfmr;
+    connect_type SINGLE_PHASE_CENTER_TAPPED;
+    install_type PADMOUNT; // Closest GridLAB-D option for a floor-mounted NEMA 1 indoor unit
+    primary_voltage 2400;
+    secondary_voltage 120; // Line-to-neutral voltage for split-phase (120/240V)
+    power_rating 15;       // 15 kVA total rating
+    powerC_rating 15;      // Match this to the phase letter used in your transformer object (e.g., powerA_rating, powerB_rating, or powerC_rating)
+    resistance 0.015;      // ~1.5% R (typical for 15 kVA DOE-efficient dry-type)
+    reactance 0.030;       // ~3.0% X (yields ~3.35% total impedance %Z)
+}
+
+#endif
 
 // T-LINE: A B [C] (choose C)
 // PRI: C
@@ -26,7 +45,7 @@ object transformer {
     phases CS;
     from Node4; // Connects to the primary networkW
     to shared_node;
-    configuration PoleTop;
+    configuration dist_xfmr;
 
     object recorder {
         property power_in, power_out, current_in_C, current_out_A, current_out_B;
