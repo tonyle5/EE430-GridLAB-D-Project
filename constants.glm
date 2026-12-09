@@ -20,6 +20,9 @@
 #ifndef OUT_DIR
 #define OUT_DIR=outputs/case1_P
 #endif
+#ifndef NEW_TRANSFORMER
+#define NEW_TRANSFORMER=-1.0
+#endif
 
 // --- WATER HEATER CONFIGURATION ---
 #define WH_LOCATION=INSIDE  // Indoor location

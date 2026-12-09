@@ -1,4 +1,4 @@
-#define OUT_DIR=outputs/old_transformer/case2_I
+#define OUT_DIR=outputs/case2_I
 #define P_FRAC=0.0
 #define I_FRAC=1.0
 #define Z_FRAC=0.0

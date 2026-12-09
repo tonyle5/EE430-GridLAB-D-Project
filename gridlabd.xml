@@ -6,7 +6,7 @@
 	<version.patch>0</version.patch>
 	<version.build>20095</version.build>
 	<version.branch>1b2e463:HEAD</version.branch>
-	<command_line>"C:\Program Files\GridLAB-D 5.3.0\bin\gridlabd.exe task3_case1_P.glm"</command_line>
+	<command_line>"gridlabd -D NEW_TRANSFORMER=1.0 -D OUTPUT_DIR=output_case3/new_transformer/15kVA/case3_Z task3_case3_Z.glm"</command_line>
 	<environment>batch</environment>
 	<quiet>FALSE</quiet>
 	<warn>TRUE</warn>
@@ -38,12 +38,12 @@
 	<object_scan>%[^:]:%d</object_scan>
 	<object_tree_balance>FALSE</object_tree_balance>
 	<kmlfile>""</kmlfile>
-	<modelname>task3_case1_P.glm</modelname>
-	<execdir>"C:\Program Files\GridLAB-D 5.3.0\bin"</execdir>
+	<modelname>task3_case3_Z.glm</modelname>
+	<execdir>gridlabd</execdir>
 	<strictnames>TRUE</strictnames>
 	<website>http://www.gridlabd.org/</website>
 	<urlbase>http://www.gridlabd.org/</urlbase>
-	<randomseed>-1708444824</randomseed>
+	<randomseed>1651676096</randomseed>
 	<include>""</include>
 	<trace>""</trace>
 	<gdb_window>FALSE</gdb_window>
@@ -114,15 +114,16 @@
 	<deltamode_preferred_module_order>TRUE</deltamode_preferred_module_order>
 	<run_powerworld>FALSE</run_powerworld>
 	<bigranks>TRUE</bigranks>
-	<exename>"C:\Program Files\GridLAB-D 5.3.0\bin\gridlabd.exe"</exename>
+	<exename>gridlabd</exename>
 	<wget_options>"maxsize:100MB;update:newer"</wget_options>
 	<svnroot>http://gridlab-d.svn.sourceforge.net/svnroot/gridlab-d</svnroot>
 	<allow_reinclude>FALSE</allow_reinclude>
-	<OUT_DIR>outputs/new_transformer/case1_P</OUT_DIR>
-	<P_FRAC>1.0</P_FRAC>
-	<I_FRAC>0.0</I_FRAC>
-	<Z_FRAC>0.0</Z_FRAC>
 	<NEW_TRANSFORMER>1.0</NEW_TRANSFORMER>
+	<OUTPUT_DIR>output_case3/new_transformer/15kVA/case3_Z</OUTPUT_DIR>
+	<OUT_DIR>outputs/new_transformer/15kVA/case3_Z</OUT_DIR>
+	<P_FRAC>0.0</P_FRAC>
+	<I_FRAC>0.0</I_FRAC>
+	<Z_FRAC>1.0</Z_FRAC>
 	<PF_VAL>0.95</PF_VAL>
 	<WH_LOCATION>INSIDE</WH_LOCATION>
 	<WH_SETPOINT>120</WH_SETPOINT>
@@ -131,19 +132,19 @@
 	<WH_CAPACITY>4.5</WH_CAPACITY>
 	<WH_INLET>60</WH_INLET>
 	<WH_UA>3.3</WH_UA>
-	<H1_METER_OUT>outputs/new_transformer/case1_P/meter_data1.csv</H1_METER_OUT>
+	<H1_METER_OUT>outputs/new_transformer/15kVA/case3_Z/meter_data1.csv</H1_METER_OUT>
 	<H1_DEMAND_IN>inputs/house_profile_1.csv</H1_DEMAND_IN>
 	<H1_WATER_IN>inputs/water_draw_1.csv</H1_WATER_IN>
-	<H1_WH_OUT>outputs/new_transformer/case1_P/water_heater1.csv</H1_WH_OUT>
-	<H2_METER_OUT>outputs/new_transformer/case1_P/meter_data2.csv</H2_METER_OUT>
+	<H1_WH_OUT>outputs/new_transformer/15kVA/case3_Z/water_heater1.csv</H1_WH_OUT>
+	<H2_METER_OUT>outputs/new_transformer/15kVA/case3_Z/meter_data2.csv</H2_METER_OUT>
 	<H2_DEMAND_IN>inputs/house_profile_2.csv</H2_DEMAND_IN>
 	<H2_WATER_IN>inputs/water_draw_2.csv</H2_WATER_IN>
-	<H2_WH_OUT>outputs/new_transformer/case1_P/water_heater2.csv</H2_WH_OUT>
-	<H3_METER_OUT>outputs/new_transformer/case1_P/meter_data3.csv</H3_METER_OUT>
+	<H2_WH_OUT>outputs/new_transformer/15kVA/case3_Z/water_heater2.csv</H2_WH_OUT>
+	<H3_METER_OUT>outputs/new_transformer/15kVA/case3_Z/meter_data3.csv</H3_METER_OUT>
 	<H3_DEMAND_IN>inputs/house_profile_3.csv</H3_DEMAND_IN>
 	<H3_WATER_IN>inputs/water_draw_3.csv</H3_WATER_IN>
-	<H3_WH_OUT>outputs/new_transformer/case1_P/water_heater3.csv</H3_WH_OUT>
-	<DISTRIBUTION_XFMR_OUT>outputs/new_transformer/case1_P/distribution_xfmr_data.csv</DISTRIBUTION_XFMR_OUT>
+	<H3_WH_OUT>outputs/new_transformer/15kVA/case3_Z/water_heater3.csv</H3_WH_OUT>
+	<DISTRIBUTION_XFMR_OUT>outputs/new_transformer/15kVA/case3_Z/distribution_xfmr_data.csv</DISTRIBUTION_XFMR_OUT>
 	<timezone>PST8</timezone>
 	<sync-order>
 		<pass>
@@ -645,7 +646,7 @@
 				<name>recorder:19</name>
 				<property>"power_in, power_out, current_in_C, current_out_A, current_out_B"</property>
 				<trigger>""</trigger>
-				<file>outputs/new_transformer/case1_P/distribution_xfmr_data.csv</file>
+				<file>outputs/new_transformer/15kVA/case3_Z/distribution_xfmr_data.csv</file>
 				<filetype>txt</filetype>
 				<mode>file</mode>
 				<multifile>""</multifile>
@@ -669,7 +670,7 @@
 				<name>recorder:21</name>
 				<property>"measured_voltage_1, measured_voltage_2, measured_current_1, measured_current_2, measured_real_power, measured_power"</property>
 				<trigger>""</trigger>
-				<file>outputs/new_transformer/case1_P/meter_data1.csv</file>
+				<file>outputs/new_transformer/15kVA/case3_Z/meter_data1.csv</file>
 				<filetype>txt</filetype>
 				<mode>file</mode>
 				<multifile>""</multifile>
@@ -693,7 +694,7 @@
 				<name>recorder:27</name>
 				<property>"temperature, actual_load, water_demand"</property>
 				<trigger>""</trigger>
-				<file>outputs/new_transformer/case1_P/water_heater1.csv</file>
+				<file>outputs/new_transformer/15kVA/case3_Z/water_heater1.csv</file>
 				<filetype>txt</filetype>
 				<mode>file</mode>
 				<multifile>""</multifile>
@@ -717,7 +718,7 @@
 				<name>recorder:29</name>
 				<property>"measured_voltage_1, measured_voltage_2, measured_current_1, measured_current_2, measured_real_power, measured_power"</property>
 				<trigger>""</trigger>
-				<file>outputs/new_transformer/case1_P/meter_data2.csv</file>
+				<file>outputs/new_transformer/15kVA/case3_Z/meter_data2.csv</file>
 				<filetype>txt</filetype>
 				<mode>file</mode>
 				<multifile>""</multifile>
@@ -741,7 +742,7 @@
 				<name>recorder:35</name>
 				<property>"temperature, actual_load, water_demand"</property>
 				<trigger>""</trigger>
-				<file>outputs/new_transformer/case1_P/water_heater2.csv</file>
+				<file>outputs/new_transformer/15kVA/case3_Z/water_heater2.csv</file>
 				<filetype>txt</filetype>
 				<mode>file</mode>
 				<multifile>""</multifile>
@@ -765,7 +766,7 @@
 				<name>recorder:37</name>
 				<property>"measured_voltage_1, measured_voltage_2, measured_current_1, measured_current_2, measured_real_power, measured_power"</property>
 				<trigger>""</trigger>
-				<file>outputs/new_transformer/case1_P/meter_data3.csv</file>
+				<file>outputs/new_transformer/15kVA/case3_Z/meter_data3.csv</file>
 				<filetype>txt</filetype>
 				<mode>file</mode>
 				<multifile>""</multifile>
@@ -789,7 +790,7 @@
 				<name>recorder:43</name>
 				<property>"temperature, actual_load, water_demand"</property>
 				<trigger>""</trigger>
-				<file>outputs/new_transformer/case1_P/water_heater3.csv</file>
+				<file>outputs/new_transformer/15kVA/case3_Z/water_heater3.csv</file>
 				<filetype>txt</filetype>
 				<mode>file</mode>
 				<multifile>""</multifile>
@@ -856,9 +857,9 @@
 				<deltamode_generator_current_B>+0+0j A</deltamode_generator_current_B>
 				<deltamode_generator_current_C>+0+0j A</deltamode_generator_current_C>
 				<deltamode_PGenTotal>+0+0j</deltamode_PGenTotal>
-				<current_inj_A>+6.72448e-14-1.23896e-12j A</current_inj_A>
-				<current_inj_B>-1.27087e-12+3.46884e-12j A</current_inj_B>
-				<current_inj_C>-0.0312732+0.151122j A</current_inj_C>
+				<current_inj_A>+5.39596e-13+2.97559e-12j A</current_inj_A>
+				<current_inj_B>+1.1365e-12+2.16935e-12j A</current_inj_B>
+				<current_inj_C>-0.031202+0.150775j A</current_inj_C>
 				<current_AB>+0+0j A</current_AB>
 				<current_BC>+0+0j A</current_BC>
 				<current_CA>+0+0j A</current_CA>
@@ -931,7 +932,7 @@
 				<bustype>PQ</bustype>
 				<busflags>HASSOURCE</busflags>
 				<maximum_voltage_error>+0.00719956 V</maximum_voltage_error>
-				<voltage_A>+7199.6+2.5084e-05d V</voltage_A>
+				<voltage_A>+7199.6+2.50279e-05d V</voltage_A>
 				<voltage_B>+7199.53-120d V</voltage_B>
 				<voltage_C>+7199.51+119.999d V</voltage_C>
 				<voltage_AB>+12470+30d V</voltage_AB>
@@ -953,9 +954,9 @@
 				<deltamode_generator_current_B>+0+0j A</deltamode_generator_current_B>
 				<deltamode_generator_current_C>+0+0j A</deltamode_generator_current_C>
 				<deltamode_PGenTotal>+0+0j</deltamode_PGenTotal>
-				<current_inj_A>-2.81252e-13+5.38005e-13j A</current_inj_A>
-				<current_inj_B>-4.74228e-14+2.84537e-13j A</current_inj_B>
-				<current_inj_C>-0.0312732+0.151122j A</current_inj_C>
+				<current_inj_A>-8.28196e-14-1.18356e-12j A</current_inj_A>
+				<current_inj_B>-6.16496e-13+1.89691e-13j A</current_inj_B>
+				<current_inj_C>-0.031202+0.150775j A</current_inj_C>
 				<current_AB>+0+0j A</current_AB>
 				<current_BC>+0+0j A</current_BC>
 				<current_CA>+0+0j A</current_CA>
@@ -1028,7 +1029,7 @@
 				<bustype>PQ</bustype>
 				<busflags>HASSOURCE</busflags>
 				<maximum_voltage_error>+0.00416 V</maximum_voltage_error>
-				<voltage_A>+2401.92+0.000250465d V</voltage_A>
+				<voltage_A>+2401.92+0.000249905d V</voltage_A>
 				<voltage_B>+2401.69-119.997d V</voltage_B>
 				<voltage_C>+2401.58+119.993d V</voltage_C>
 				<voltage_AB>+4159.99+30d V</voltage_AB>
@@ -1050,9 +1051,9 @@
 				<deltamode_generator_current_B>+0+0j A</deltamode_generator_current_B>
 				<deltamode_generator_current_C>+0+0j A</deltamode_generator_current_C>
 				<deltamode_PGenTotal>+0+0j</deltamode_PGenTotal>
-				<current_inj_A>+4.08881e-13-2.91434e-13j A</current_inj_A>
-				<current_inj_B>-2.83565e-13+1.13026e-12j A</current_inj_B>
-				<current_inj_C>-0.0937443+0.453003j A</current_inj_C>
+				<current_inj_A>+5.50046e-13+1.58645e-12j A</current_inj_A>
+				<current_inj_B>+3.49276e-13-3.67401e-13j A</current_inj_B>
+				<current_inj_C>-0.0935309+0.451961j A</current_inj_C>
 				<current_AB>+0+0j A</current_AB>
 				<current_BC>+0+0j A</current_BC>
 				<current_CA>+0+0j A</current_CA>
@@ -1125,7 +1126,7 @@
 				<bustype>PQ</bustype>
 				<busflags>HASSOURCE</busflags>
 				<maximum_voltage_error>+0.00416 V</maximum_voltage_error>
-				<voltage_A>+2402.05+0.000475822d V</voltage_A>
+				<voltage_A>+2402.05+0.000474758d V</voltage_A>
 				<voltage_B>+2401.61-119.994d V</voltage_B>
 				<voltage_C>+2401.43+119.988d V</voltage_C>
 				<voltage_AB>+4159.98+30.0001d V</voltage_AB>
@@ -1149,7 +1150,7 @@
 				<deltamode_PGenTotal>+0+0j</deltamode_PGenTotal>
 				<current_inj_A>+0+0j A</current_inj_A>
 				<current_inj_B>+0+0j A</current_inj_B>
-				<current_inj_C>-0.0937443+0.453003j A</current_inj_C>
+				<current_inj_C>-0.0935309+0.451961j A</current_inj_C>
 				<current_AB>+0+0j A</current_AB>
 				<current_BC>+0+0j A</current_BC>
 				<current_CA>+0+0j A</current_CA>
@@ -1236,15 +1237,15 @@
 				<measured_reactive_energy>+0 VAh</measured_reactive_energy>
 				<measured_reactive_energy_delta>+0 VAh</measured_reactive_energy_delta>
 				<measured_energy_delta_timestep>-1 s</measured_energy_delta_timestep>
-				<measured_power>+1111.04+18.306d VA</measured_power>
-				<measured_power_A>+1.43354e-09+101.468d VA</measured_power_A>
-				<measured_power_B>+2.36637e-09+49.3869d VA</measured_power_B>
-				<measured_power_C>+1111.04+18.306d VA</measured_power_C>
-				<measured_demand>+1054.81 W</measured_demand>
-				<measured_real_power>+1054.81 W</measured_real_power>
-				<measured_reactive_power>+348.968 VAr</measured_reactive_power>
+				<measured_power>+1108.49+18.3057d VA</measured_power>
+				<measured_power_A>+2.35005e-09+84.1494d VA</measured_power_A>
+				<measured_power_B>+5.29958e-10+123.848d VA</measured_power_B>
+				<measured_power_C>+1108.49+18.3057d VA</measured_power_C>
+				<measured_demand>+1052.39 W</measured_demand>
+				<measured_real_power>+1052.39 W</measured_real_power>
+				<measured_reactive_power>+348.161 VAr</measured_reactive_power>
 				<meter_power_consumption>+0+0j VA</meter_power_consumption>
-				<measured_voltage_A>+2401.79+2.5084e-05d V</measured_voltage_A>
+				<measured_voltage_A>+2401.79+2.50279e-05d V</measured_voltage_A>
 				<measured_voltage_B>+2401.77-120d V</measured_voltage_B>
 				<measured_voltage_C>+2401.72+119.998d V</measured_voltage_C>
 				<measured_voltage_AB>+4160+30d V</measured_voltage_AB>
@@ -1305,9 +1306,9 @@
 				<measured_avg_real_power_C_in_interval>+0 W</measured_avg_real_power_C_in_interval>
 				<measured_avg_reactive_power_C_in_interval>+0 VAr</measured_avg_reactive_power_C_in_interval>
 				<measured_stats_interval>-1 s</measured_stats_interval>
-				<measured_current_A>-1.18669e-13-5.84949e-13j A</measured_current_A>
-				<measured_current_B>-9.68406e-13-1.81466e-13j A</measured_current_B>
-				<measured_current_C>-0.0937443+0.453003j A</measured_current_C>
+				<measured_current_A>+9.97397e-14-9.7336e-13j A</measured_current_A>
+				<measured_current_B>-9.72555e-14+1.98064e-13j A</measured_current_B>
+				<measured_current_C>-0.0935309+0.451961j A</measured_current_C>
 				<customer_interrupted>FALSE</customer_interrupted>
 				<customer_interrupted_secondary>FALSE</customer_interrupted_secondary>
 				<monthly_bill>+0 $</monthly_bill>
@@ -1328,7 +1329,7 @@
 				<bustype>PQ</bustype>
 				<busflags>HASSOURCE</busflags>
 				<maximum_voltage_error>+0.00416 V</maximum_voltage_error>
-				<voltage_A>+2401.79+2.5084e-05d V</voltage_A>
+				<voltage_A>+2401.79+2.50279e-05d V</voltage_A>
 				<voltage_B>+2401.77-120d V</voltage_B>
 				<voltage_C>+2401.72+119.998d V</voltage_C>
 				<voltage_AB>+4160+30d V</voltage_AB>
@@ -1350,9 +1351,9 @@
 				<deltamode_generator_current_B>+0+0j A</deltamode_generator_current_B>
 				<deltamode_generator_current_C>+0+0j A</deltamode_generator_current_C>
 				<deltamode_PGenTotal>+0+0j</deltamode_PGenTotal>
-				<current_inj_A>-1.18669e-13-5.84949e-13j A</current_inj_A>
-				<current_inj_B>-9.68406e-13-1.81466e-13j A</current_inj_B>
-				<current_inj_C>-0.0937443+0.453003j A</current_inj_C>
+				<current_inj_A>+9.97397e-14-9.7336e-13j A</current_inj_A>
+				<current_inj_B>-9.72555e-14+1.98064e-13j A</current_inj_B>
+				<current_inj_C>-0.0935309+0.451961j A</current_inj_C>
 				<current_AB>+0+0j A</current_AB>
 				<current_BC>+0+0j A</current_BC>
 				<current_CA>+0+0j A</current_CA>
@@ -1452,25 +1453,25 @@
 				<status>CLOSED</status>
 				<from>Node1</from>
 				<to>Node2</to>
-				<power_in>+1054.82+349.018j VA</power_in>
-				<power_out>+1054.82+349.005j VA</power_out>
-				<power_out_real>+1054.82 W</power_out_real>
-				<power_losses>+0.00362021+0.0127496j VA</power_losses>
-				<power_in_A>+4.84133e-10+8.91997e-09j VA</power_in_A>
-				<power_in_B>-1.70534e-08+2.04109e-08j VA</power_in_B>
-				<power_in_C>+1054.82+349.018j VA</power_in_C>
-				<power_out_A>+4.84132e-10+8.92002e-09j VA</power_out_A>
-				<power_out_B>-1.70534e-08+2.04107e-08j VA</power_out_B>
-				<power_out_C>+1054.82+349.005j VA</power_out_C>
-				<power_losses_A>+1.03231e-15-5.31433e-14j VA</power_losses_A>
-				<power_losses_B>+4.50579e-14+1.63656e-13j VA</power_losses_B>
-				<power_losses_C>+0.00362021+0.0127496j VA</power_losses_C>
-				<current_out_A>+6.72448e-14-1.23896e-12j A</current_out_A>
-				<current_out_B>-1.27087e-12+3.46884e-12j A</current_out_B>
-				<current_out_C>-0.0312732+0.151122j A</current_out_C>
-				<current_in_A>+6.72448e-14-1.23896e-12j A</current_in_A>
-				<current_in_B>-1.27087e-12+3.46884e-12j A</current_in_B>
-				<current_in_C>-0.0312732+0.151122j A</current_in_C>
+				<power_in>+1052.4+348.211j VA</power_in>
+				<power_out>+1052.4+348.198j VA</power_out>
+				<power_out_real>+1052.4 W</power_out_real>
+				<power_losses>+0.00360358+0.012691j VA</power_losses>
+				<power_in_A>+3.88485e-09-2.14229e-08j VA</power_in_A>
+				<power_in_B>-1.7617e-08+7.23092e-10j VA</power_in_B>
+				<power_in_C>+1052.4+348.211j VA</power_in_C>
+				<power_out_A>+3.88489e-09-2.1423e-08j VA</power_out_A>
+				<power_out_B>-1.7617e-08+7.22997e-10j VA</power_out_B>
+				<power_out_C>+1052.4+348.198j VA</power_out_C>
+				<power_losses_A>+3.23578e-14+1.25135e-13j VA</power_losses_A>
+				<power_losses_B>+6.01193e-14+9.48147e-14j VA</power_losses_B>
+				<power_losses_C>+0.00360358+0.012691j VA</power_losses_C>
+				<current_out_A>+5.39596e-13+2.97559e-12j A</current_out_A>
+				<current_out_B>+1.1365e-12+2.16935e-12j A</current_out_B>
+				<current_out_C>-0.031202+0.150775j A</current_out_C>
+				<current_in_A>+5.39596e-13+2.97559e-12j A</current_in_A>
+				<current_in_B>+1.1365e-12+2.16935e-12j A</current_in_B>
+				<current_in_C>-0.031202+0.150775j A</current_in_C>
 				<fault_current_in_A>+0+0j A</fault_current_in_A>
 				<fault_current_in_B>+0+0j A</fault_current_in_B>
 				<fault_current_in_C>+0+0j A</fault_current_in_C>
@@ -1509,25 +1510,25 @@
 				<status>CLOSED</status>
 				<from>substation_meter</from>
 				<to>Node3</to>
-				<power_in>+1111.04+18.306d VA</power_in>
-				<power_out>+1054.78+348.853j VA</power_out>
-				<power_out_real>+1054.78 W</power_out_real>
-				<power_losses>+0.119091+74.1482d VA</power_losses>
-				<power_in_A>+1.43354e-09+101.468d VA</power_in_A>
-				<power_in_B>+2.36637e-09+49.3869d VA</power_in_B>
-				<power_in_C>+1111.04+18.306d VA</power_in_C>
-				<power_out_A>-2.85039e-10+1.405e-09j VA</power_out_A>
-				<power_out_B>+1.54025e-09+1.79638e-09j VA</power_out_B>
-				<power_out_C>+1054.78+348.853j VA</power_out_C>
-				<power_losses_A>+7.66449e-14-74.3125d VA</power_losses_A>
-				<power_losses_B>+1.35703e-13-5.88561d VA</power_losses_B>
-				<power_losses_C>+0.119091+74.1482d VA</power_losses_C>
-				<current_out_A>-1.18669e-13-5.84949e-13j A</current_out_A>
-				<current_out_B>-9.68406e-13-1.81466e-13j A</current_out_B>
-				<current_out_C>-0.0937443+0.453003j A</current_out_C>
-				<current_in_A>-1.18669e-13-5.84949e-13j A</current_in_A>
-				<current_in_B>-9.68406e-13-1.81466e-13j A</current_in_B>
-				<current_in_C>-0.0937443+0.453003j A</current_in_C>
+				<power_in>+1108.49+18.3057d VA</power_in>
+				<power_out>+1052.36+348.047j VA</power_out>
+				<power_out_real>+1052.36 W</power_out_real>
+				<power_losses>+0.118544+74.1482d VA</power_losses>
+				<power_in_A>+2.35005e-09+84.1494d VA</power_in_A>
+				<power_in_B>+5.29958e-10+123.848d VA</power_in_B>
+				<power_in_C>+1108.49+18.3057d VA</power_in_C>
+				<power_out_A>+2.39556e-10+2.33793e-09j VA</power_out_A>
+				<power_out_B>-2.95192e-10+4.40113e-10j VA</power_out_B>
+				<power_out_C>+1052.36+348.047j VA</power_out_C>
+				<power_losses_A>+1.25357e-13-88.3691d VA</power_losses_A>
+				<power_losses_B>+3.03213e-14+68.5755d VA</power_losses_B>
+				<power_losses_C>+0.118544+74.1482d VA</power_losses_C>
+				<current_out_A>+9.97397e-14-9.7336e-13j A</current_out_A>
+				<current_out_B>-9.72555e-14+1.98064e-13j A</current_out_B>
+				<current_out_C>-0.0935309+0.451961j A</current_out_C>
+				<current_in_A>+9.97397e-14-9.7336e-13j A</current_in_A>
+				<current_in_B>-9.72555e-14+1.98064e-13j A</current_in_B>
+				<current_in_C>-0.0935309+0.451961j A</current_in_C>
 				<fault_current_in_A>+0+0j A</fault_current_in_A>
 				<fault_current_in_B>+0+0j A</fault_current_in_B>
 				<fault_current_in_C>+0+0j A</fault_current_in_C>
@@ -1566,25 +1567,25 @@
 				<status>CLOSED</status>
 				<from>Node3</from>
 				<to>Node4</to>
-				<power_in>+1054.78+348.853j VA</power_in>
-				<power_out>+1054.75+348.739j VA</power_out>
-				<power_out_real>+1054.75 W</power_out_real>
-				<power_losses>+0.0325297+0.114562j VA</power_losses>
-				<power_in_A>+9.82097e-10+7.00004e-10j VA</power_in_A>
-				<power_in_B>-2.01045e-09+1.94696e-09j VA</power_in_B>
-				<power_in_C>+1054.78+348.853j VA</power_in_C>
-				<power_out_A>+9.82146e-10+7.00045e-10j VA</power_out_A>
-				<power_out_B>-2.01047e-09+1.9468e-09j VA</power_out_B>
-				<power_out_C>+1054.75+348.739j VA</power_out_C>
-				<power_losses_A>+4.96096e-14-4.11855e-14j VA</power_losses_A>
-				<power_losses_B>+2.60924e-14+1.58363e-13j VA</power_losses_B>
-				<power_losses_C>+0.0325297+0.114562j VA</power_losses_C>
-				<current_out_A>+4.08881e-13-2.91434e-13j A</current_out_A>
-				<current_out_B>-2.83565e-13+1.13026e-12j A</current_out_B>
-				<current_out_C>-0.0937443+0.453003j A</current_out_C>
-				<current_in_A>+4.08881e-13-2.91434e-13j A</current_in_A>
-				<current_in_B>-2.83565e-13+1.13026e-12j A</current_in_B>
-				<current_in_C>-0.0937443+0.453003j A</current_in_C>
+				<power_in>+1052.36+348.047j VA</power_in>
+				<power_out>+1052.32+347.933j VA</power_out>
+				<power_out_real>+1052.32 W</power_out_real>
+				<power_losses>+0.0323803+0.114036j VA</power_losses>
+				<power_in_A>+1.32118e-09-3.81053e-09j VA</power_in_A>
+				<power_in_B>+3.448e-10-1.16764e-09j VA</power_in_B>
+				<power_in_C>+1052.36+348.047j VA</power_in_C>
+				<power_out_A>+1.32127e-09-3.81072e-09j VA</power_out_A>
+				<power_out_B>+3.44844e-10-1.16759e-09j VA</power_out_B>
+				<power_out_C>+1052.32+347.933j VA</power_out_C>
+				<power_losses_A>+8.52352e-14+1.97516e-13j VA</power_losses_A>
+				<power_losses_B>+4.36714e-14-5.42711e-14j VA</power_losses_B>
+				<power_losses_C>+0.0323803+0.114036j VA</power_losses_C>
+				<current_out_A>+5.50046e-13+1.58645e-12j A</current_out_A>
+				<current_out_B>+3.49276e-13-3.67401e-13j A</current_out_B>
+				<current_out_C>-0.0935309+0.451961j A</current_out_C>
+				<current_in_A>+5.50046e-13+1.58645e-12j A</current_in_A>
+				<current_in_B>+3.49276e-13-3.67401e-13j A</current_in_B>
+				<current_in_C>-0.0935309+0.451961j A</current_in_C>
 				<fault_current_in_A>+0+0j A</fault_current_in_A>
 				<fault_current_in_B>+0+0j A</fault_current_in_B>
 				<fault_current_in_C>+0+0j A</fault_current_in_C>
@@ -1804,25 +1805,25 @@
 				<status>CLOSED</status>
 				<from>Node2</from>
 				<to>substation_meter</to>
-				<power_in>+1054.82+349.005j VA</power_in>
-				<power_out>+1111.04+18.306d VA</power_out>
-				<power_out_real>+1054.81 W</power_out_real>
-				<power_losses>+0.00617231+0.0370339j VA</power_losses>
-				<power_in_A>-2.0249e-09-3.87342e-09j VA</power_in_A>
-				<power_in_B>-1.60337e-09+1.31994e-09j VA</power_in_B>
-				<power_in_C>+1054.82+349.005j VA</power_in_C>
-				<power_out_A>+4.37077e-09-117.599d VA</power_out_A>
-				<power_out_B>+2.07679e-09+140.538d VA</power_out_B>
-				<power_out_C>+1111.04+18.306d VA</power_out_C>
+				<power_in>+1052.4+348.198j VA</power_in>
+				<power_out>+1108.49+18.3057d VA</power_out>
+				<power_out_real>+1052.39 W</power_out_real>
+				<power_losses>+0.00614397+0.0368638j VA</power_losses>
+				<power_in_A>-5.96272e-10+8.52119e-09j VA</power_in_A>
+				<power_in_B>+1.0365e-09+4.52669e-09j VA</power_in_B>
+				<power_in_C>+1052.4+348.198j VA</power_in_C>
+				<power_out_A>+8.54203e-09+94.0028d VA</power_out_A>
+				<power_out_B>+4.64384e-09+77.103d VA</power_out_B>
+				<power_out_C>+1108.49+18.3057d VA</power_out_C>
 				<power_losses_A>+nan+0j VA</power_losses_A>
 				<power_losses_B>+nan+0j VA</power_losses_B>
 				<power_losses_C>+nan+0j VA</power_losses_C>
-				<current_out_A>-8.43081e-13+1.61272e-12j A</current_out_A>
-				<current_out_B>-1.42154e-13+8.52926e-13j A</current_out_B>
-				<current_out_C>-0.0937443+0.453003j A</current_out_C>
-				<current_in_A>-2.81252e-13+5.38005e-13j A</current_in_A>
-				<current_in_B>-4.74228e-14+2.84537e-13j A</current_in_B>
-				<current_in_C>-0.0312732+0.151122j A</current_in_C>
+				<current_out_A>-2.4826e-13-3.54785e-12j A</current_out_A>
+				<current_out_B>-1.84801e-12+5.68617e-13j A</current_out_B>
+				<current_out_C>-0.0935309+0.451961j A</current_out_C>
+				<current_in_A>-8.28196e-14-1.18356e-12j A</current_in_A>
+				<current_in_B>-6.16496e-13+1.89691e-13j A</current_in_B>
+				<current_in_C>-0.031202+0.150775j A</current_in_C>
 				<fault_current_in_A>+0+0j A</fault_current_in_A>
 				<fault_current_in_B>+0+0j A</fault_current_in_B>
 				<fault_current_in_C>+0+0j A</fault_current_in_C>
@@ -1874,25 +1875,25 @@
 				<status>CLOSED</status>
 				<from>Node4</from>
 				<to>shared_node</to>
-				<power_in>+1054.75+348.739j VA</power_in>
-				<power_out>+1108.96+18.1949d VA</power_out>
-				<power_out_real>+1053.51 W</power_out_real>
-				<power_losses>+1.23265+2.46529j VA</power_losses>
+				<power_in>+1052.32+347.933j VA</power_in>
+				<power_out>+1106.42+18.1949d VA</power_out>
+				<power_out_real>+1051.1 W</power_out_real>
+				<power_losses>+1.22699+2.45397j VA</power_losses>
 				<power_in_A>+0+0j VA</power_in_A>
 				<power_in_B>-0+0j VA</power_in_B>
-				<power_in_C>+1054.75+348.739j VA</power_in_C>
-				<power_out_A>+554.481+18.1949d VA</power_out_A>
-				<power_out_B>+526.757+173.137j VA</power_out_B>
-				<power_out_C>+0-0j VA</power_out_C>
+				<power_in_C>+1052.32+347.933j VA</power_in_C>
+				<power_out_A>+553.209+18.1949d VA</power_out_A>
+				<power_out_B>+525.549+172.74j VA</power_out_B>
+				<power_out_C>-0+0j VA</power_out_C>
 				<power_losses_A>+0+0j VA</power_losses_A>
 				<power_losses_B>+0+0j VA</power_losses_B>
-				<power_losses_C>+1.23265+2.46529j VA</power_losses_C>
-				<current_out_A>-0.937443+4.53003j A</current_out_A>
-				<current_out_B>+0.937443-4.53003j A</current_out_B>
-				<current_out_C>-0+4.54747e-13j A</current_out_C>
+				<power_losses_C>+1.22699+2.45397j VA</power_losses_C>
+				<current_out_A>-0.935309+4.51961j A</current_out_A>
+				<current_out_B>+0.935309-4.51961j A</current_out_B>
+				<current_out_C>-0-0j A</current_out_C>
 				<current_in_A>+0+0j A</current_in_A>
 				<current_in_B>+0+0j A</current_in_B>
-				<current_in_C>-0.0937443+0.453003j A</current_in_C>
+				<current_in_C>-0.0935309+0.451961j A</current_in_C>
 				<fault_current_in_A>+0+0j A</fault_current_in_A>
 				<fault_current_in_B>+0+0j A</fault_current_in_B>
 				<fault_current_in_C>+0+0j A</fault_current_in_C>
@@ -1943,7 +1944,7 @@
 				<voltage_1>+119.862+119.887d V</voltage_1>
 				<voltage_2>+119.862+119.887d V</voltage_2>
 				<voltage_N>+0+0d V</voltage_N>
-				<voltage_12>+239.724+119.887d V</voltage_12>
+				<voltage_12>+239.725+119.887d V</voltage_12>
 				<voltage_1N>+119.862+119.887d V</voltage_1N>
 				<voltage_2N>+119.862+119.887d V</voltage_2N>
 				<prerotated_current_1>+0+0i A</prerotated_current_1>
@@ -1966,10 +1967,10 @@
 				<current_12>+0+0i A</current_12>
 				<power_1>+0+0i VA</power_1>
 				<power_2>+0+0i VA</power_2>
-				<power_12>+5.68434e-14+0i VA</power_12>
+				<power_12>+0+0i VA</power_12>
 				<shunt_1>+0+0i S</shunt_1>
 				<shunt_2>+0+0i S</shunt_2>
-				<shunt_12>+0+0i S</shunt_12>
+				<shunt_12>-8.67362e-19+4.33681e-19i S</shunt_12>
 				<house_present>TRUE</house_present>
 				<Norton_dynamic>FALSE</Norton_dynamic>
 				<Norton_dynamic_child>FALSE</Norton_dynamic_child>
@@ -2020,13 +2021,13 @@
 				<measured_reactive_energy>+0 VAh</measured_reactive_energy>
 				<measured_reactive_energy_delta>+0 VAh</measured_reactive_energy_delta>
 				<measured_energy_delta_timestep>-1 s</measured_energy_delta_timestep>
-				<measured_power>+319.479+18.1949d VA</measured_power>
-				<indiv_measured_power_1>+159.74+18.1949d VA</indiv_measured_power_1>
-				<indiv_measured_power_2>+151.753+49.8787j VA</indiv_measured_power_2>
+				<measured_power>+318.746+18.1949d VA</measured_power>
+				<indiv_measured_power_1>+159.373+18.1949d VA</indiv_measured_power_1>
+				<indiv_measured_power_2>+151.404+49.7642j VA</indiv_measured_power_2>
 				<indiv_measured_power_N>+0+0d VA</indiv_measured_power_N>
-				<measured_demand>+303.505 W</measured_demand>
-				<measured_real_power>+303.505 W</measured_real_power>
-				<measured_reactive_power>+99.7573 VAr</measured_reactive_power>
+				<measured_demand>+302.809 W</measured_demand>
+				<measured_real_power>+302.809 W</measured_real_power>
+				<measured_reactive_power>+99.5285 VAr</measured_reactive_power>
 				<meter_power_consumption>+0+0j VA</meter_power_consumption>
 				<measured_voltage_1>+119.862+119.887d V</measured_voltage_1>
 				<measured_voltage_2>+119.862+119.887d V</measured_voltage_2>
@@ -2053,8 +2054,8 @@
 				<measured_avg_real_power_in_interval>+0 W</measured_avg_real_power_in_interval>
 				<measured_avg_reactive_power_in_interval>+0 VAr</measured_avg_reactive_power_in_interval>
 				<measured_stats_interval>+0 s</measured_stats_interval>
-				<measured_current_1>-0.270066+1.30505j A</measured_current_1>
-				<measured_current_2>+0.270066-1.30505j A</measured_current_2>
+				<measured_current_1>-0.269451+1.30205j A</measured_current_1>
+				<measured_current_2>+0.269451-1.30205j A</measured_current_2>
 				<measured_current_N>-0-0j A</measured_current_N>
 				<customer_interrupted>FALSE</customer_interrupted>
 				<customer_interrupted_secondary>FALSE</customer_interrupted_secondary>
@@ -2079,7 +2080,7 @@
 				<voltage_1>+119.862+119.887d V</voltage_1>
 				<voltage_2>+119.862+119.887d V</voltage_2>
 				<voltage_N>+0+0d V</voltage_N>
-				<voltage_12>+239.724+119.887d V</voltage_12>
+				<voltage_12>+239.725+119.887d V</voltage_12>
 				<voltage_1N>+119.862+119.887d V</voltage_1N>
 				<voltage_2N>+119.862+119.887d V</voltage_2N>
 				<prerotated_current_1>+0+0i A</prerotated_current_1>
@@ -2155,13 +2156,13 @@
 				<measured_reactive_energy>+0 VAh</measured_reactive_energy>
 				<measured_reactive_energy_delta>+0 VAh</measured_reactive_energy_delta>
 				<measured_energy_delta_timestep>-1 s</measured_energy_delta_timestep>
-				<measured_power>+595.918+18.1949d VA</measured_power>
-				<indiv_measured_power_1>+297.959+18.1949d VA</indiv_measured_power_1>
-				<indiv_measured_power_2>+283.061+93.0377j VA</indiv_measured_power_2>
+				<measured_power>+594.551+18.1949d VA</measured_power>
+				<indiv_measured_power_1>+297.276+18.1949d VA</indiv_measured_power_1>
+				<indiv_measured_power_2>+282.412+92.8243j VA</indiv_measured_power_2>
 				<indiv_measured_power_N>+0+0d VA</indiv_measured_power_N>
-				<measured_demand>+566.122 W</measured_demand>
-				<measured_real_power>+566.122 W</measured_real_power>
-				<measured_reactive_power>+186.075 VAr</measured_reactive_power>
+				<measured_demand>+564.824 W</measured_demand>
+				<measured_real_power>+564.824 W</measured_real_power>
+				<measured_reactive_power>+185.649 VAr</measured_reactive_power>
 				<meter_power_consumption>+0+0j VA</meter_power_consumption>
 				<measured_voltage_1>+119.862+119.887d V</measured_voltage_1>
 				<measured_voltage_2>+119.862+119.887d V</measured_voltage_2>
@@ -2188,8 +2189,8 @@
 				<measured_avg_real_power_in_interval>+0 W</measured_avg_real_power_in_interval>
 				<measured_avg_reactive_power_in_interval>+0 VAr</measured_avg_reactive_power_in_interval>
 				<measured_stats_interval>+0 s</measured_stats_interval>
-				<measured_current_1>-0.503749+2.43428j A</measured_current_1>
-				<measured_current_2>+0.503749-2.43428j A</measured_current_2>
+				<measured_current_1>-0.502603+2.42868j A</measured_current_1>
+				<measured_current_2>+0.502603-2.42868j A</measured_current_2>
 				<measured_current_N>-0-0j A</measured_current_N>
 				<customer_interrupted>FALSE</customer_interrupted>
 				<customer_interrupted_secondary>FALSE</customer_interrupted_secondary>
@@ -2214,7 +2215,7 @@
 				<voltage_1>+119.862+119.887d V</voltage_1>
 				<voltage_2>+119.862+119.887d V</voltage_2>
 				<voltage_N>+0+0d V</voltage_N>
-				<voltage_12>+239.724+119.887d V</voltage_12>
+				<voltage_12>+239.725+119.887d V</voltage_12>
 				<voltage_1N>+119.862+119.887d V</voltage_1N>
 				<voltage_2N>+119.862+119.887d V</voltage_2N>
 				<prerotated_current_1>+0+0i A</prerotated_current_1>
@@ -2290,13 +2291,13 @@
 				<measured_reactive_energy>+0 VAh</measured_reactive_energy>
 				<measured_reactive_energy_delta>+0 VAh</measured_reactive_energy_delta>
 				<measured_energy_delta_timestep>-1 s</measured_energy_delta_timestep>
-				<measured_power>+193.565+18.1949d VA</measured_power>
-				<indiv_measured_power_1>+96.7826+18.1949d VA</indiv_measured_power_1>
-				<indiv_measured_power_2>+91.9435+30.2204j VA</indiv_measured_power_2>
+				<measured_power>+193.121+18.1949d VA</measured_power>
+				<indiv_measured_power_1>+96.5606+18.1949d VA</indiv_measured_power_1>
+				<indiv_measured_power_2>+91.7326+30.151j VA</indiv_measured_power_2>
 				<indiv_measured_power_N>+0+0d VA</indiv_measured_power_N>
-				<measured_demand>+183.887 W</measured_demand>
-				<measured_real_power>+183.887 W</measured_real_power>
-				<measured_reactive_power>+60.4407 VAr</measured_reactive_power>
+				<measured_demand>+183.465 W</measured_demand>
+				<measured_real_power>+183.465 W</measured_real_power>
+				<measured_reactive_power>+60.3021 VAr</measured_reactive_power>
 				<meter_power_consumption>+0+0j VA</meter_power_consumption>
 				<measured_voltage_1>+119.862+119.887d V</measured_voltage_1>
 				<measured_voltage_2>+119.862+119.887d V</measured_voltage_2>
@@ -2323,8 +2324,8 @@
 				<measured_avg_real_power_in_interval>+0 W</measured_avg_real_power_in_interval>
 				<measured_avg_reactive_power_in_interval>+0 VAr</measured_avg_reactive_power_in_interval>
 				<measured_stats_interval>+0 s</measured_stats_interval>
-				<measured_current_1>-0.163627+0.790699j A</measured_current_1>
-				<measured_current_2>+0.163627-0.790699j A</measured_current_2>
+				<measured_current_1>-0.163255+0.788881j A</measured_current_1>
+				<measured_current_2>+0.163255-0.788881j A</measured_current_2>
 				<measured_current_N>-0-0j A</measured_current_N>
 				<customer_interrupted>FALSE</customer_interrupted>
 				<customer_interrupted_secondary>FALSE</customer_interrupted_secondary>
@@ -2349,7 +2350,7 @@
 				<voltage_1>+119.862+119.887d V</voltage_1>
 				<voltage_2>+119.862+119.887d V</voltage_2>
 				<voltage_N>+0+0d V</voltage_N>
-				<voltage_12>+239.724+119.887d V</voltage_12>
+				<voltage_12>+239.725+119.887d V</voltage_12>
 				<voltage_1N>+119.862+119.887d V</voltage_1N>
 				<voltage_2N>+119.862+119.887d V</voltage_2N>
 				<prerotated_current_1>+0+0i A</prerotated_current_1>
@@ -2506,13 +2507,13 @@
 				<load_priority>DISCRETIONARY</load_priority>
 				<constant_power_1>+0+0i VA</constant_power_1>
 				<constant_power_2>+0+0i VA</constant_power_2>
-				<constant_power_12>+303.505+99.7573j VA</constant_power_12>
+				<constant_power_12>+0+0j VA</constant_power_12>
 				<constant_power_1_real>+0 W</constant_power_1_real>
 				<constant_power_2_real>+0 W</constant_power_2_real>
-				<constant_power_12_real>+303.505 W</constant_power_12_real>
+				<constant_power_12_real>+0 W</constant_power_12_real>
 				<constant_power_1_reac>+0 VAr</constant_power_1_reac>
 				<constant_power_2_reac>+0 VAr</constant_power_2_reac>
-				<constant_power_12_reac>+99.7573 VAr</constant_power_12_reac>
+				<constant_power_12_reac>+0 VAr</constant_power_12_reac>
 				<constant_current_1>+0+0i A</constant_current_1>
 				<constant_current_2>+0+0i A</constant_current_2>
 				<constant_current_12>+0+0j A</constant_current_12>
@@ -2524,20 +2525,20 @@
 				<constant_current_12_reac>+0 A</constant_current_12_reac>
 				<constant_impedance_1>+0+0i Ohm</constant_impedance_1>
 				<constant_impedance_2>+0+0i Ohm</constant_impedance_2>
-				<constant_impedance_12>+0+0j Ohm</constant_impedance_12>
+				<constant_impedance_12>+171.279+56.2966j Ohm</constant_impedance_12>
 				<constant_impedance_1_real>+0 Ohm</constant_impedance_1_real>
 				<constant_impedance_2_real>+0 Ohm</constant_impedance_2_real>
-				<constant_impedance_12_real>+0 Ohm</constant_impedance_12_real>
+				<constant_impedance_12_real>+171.279 Ohm</constant_impedance_12_real>
 				<constant_impedance_1_reac>+0 Ohm</constant_impedance_1_reac>
 				<constant_impedance_2_reac>+0 Ohm</constant_impedance_2_reac>
-				<constant_impedance_12_reac>+0 Ohm</constant_impedance_12_reac>
+				<constant_impedance_12_reac>+56.2966 Ohm</constant_impedance_12_reac>
 				<measured_voltage_1>+119.862+119.887d V</measured_voltage_1>
 				<measured_voltage_2>+119.862+119.887d V</measured_voltage_2>
-				<measured_voltage_12>+239.724+119.887d V</measured_voltage_12>
-				<indiv_measured_power_1>+159.74+18.1949d VA</indiv_measured_power_1>
-				<indiv_measured_power_2>+159.74+18.1949d VA</indiv_measured_power_2>
+				<measured_voltage_12>+239.725+119.887d V</measured_voltage_12>
+				<indiv_measured_power_1>+159.373+18.1949d VA</indiv_measured_power_1>
+				<indiv_measured_power_2>+159.373+18.1949d VA</indiv_measured_power_2>
 				<indiv_measured_power_12>-0+0j VA</indiv_measured_power_12>
-				<measured_power>+319.479+18.1949d VA</measured_power>
+				<measured_power>+318.746+18.1949d VA</measured_power>
 				<base_power_1>+0 VA</base_power_1>
 				<base_power_2>+0 VA</base_power_2>
 				<base_power_12>+319.479 VA</base_power_12>
@@ -2556,16 +2557,16 @@
 				<power_fraction_2>+0 pu</power_fraction_2>
 				<current_fraction_2>+0 pu</current_fraction_2>
 				<impedance_fraction_2>+0 pu</impedance_fraction_2>
-				<power_fraction_12>+1 pu</power_fraction_12>
+				<power_fraction_12>+0 pu</power_fraction_12>
 				<current_fraction_12>+0 pu</current_fraction_12>
-				<impedance_fraction_12>+0 pu</impedance_fraction_12>
+				<impedance_fraction_12>+1 pu</impedance_fraction_12>
 				<bustype>PQ</bustype>
 				<busflags>HASSOURCE</busflags>
 				<maximum_voltage_error>+0.00012 V</maximum_voltage_error>
 				<voltage_1>+119.862+119.887d V</voltage_1>
 				<voltage_2>+119.862+119.887d V</voltage_2>
 				<voltage_N>+0+0d V</voltage_N>
-				<voltage_12>+239.724+119.887d V</voltage_12>
+				<voltage_12>+239.725+119.887d V</voltage_12>
 				<voltage_1N>+119.862+119.887d V</voltage_1N>
 				<voltage_2N>+119.862+119.887d V</voltage_2N>
 				<prerotated_current_1>+0+0i A</prerotated_current_1>
@@ -2589,10 +2590,10 @@
 				<current_12>+0+0i A</current_12>
 				<power_1>+0+0i VA</power_1>
 				<power_2>+0+0i VA</power_2>
-				<power_12>+303.505+99.7573i VA</power_12>
+				<power_12>+0+0i VA</power_12>
 				<shunt_1>+0+0i S</shunt_1>
 				<shunt_2>+0+0i S</shunt_2>
-				<shunt_12>+0+0i S</shunt_12>
+				<shunt_12>+0.00526919-0.0017319i S</shunt_12>
 				<house_present>FALSE</house_present>
 				<Norton_dynamic>FALSE</Norton_dynamic>
 				<Norton_dynamic_child>FALSE</Norton_dynamic_child>
@@ -2640,13 +2641,13 @@
 				<load_priority>DISCRETIONARY</load_priority>
 				<constant_power_1>+0+0i VA</constant_power_1>
 				<constant_power_2>+0+0i VA</constant_power_2>
-				<constant_power_12>+566.122+186.075j VA</constant_power_12>
+				<constant_power_12>+0+0j VA</constant_power_12>
 				<constant_power_1_real>+0 W</constant_power_1_real>
 				<constant_power_2_real>+0 W</constant_power_2_real>
-				<constant_power_12_real>+566.122 W</constant_power_12_real>
+				<constant_power_12_real>+0 W</constant_power_12_real>
 				<constant_power_1_reac>+0 VAr</constant_power_1_reac>
 				<constant_power_2_reac>+0 VAr</constant_power_2_reac>
-				<constant_power_12_reac>+186.075 VAr</constant_power_12_reac>
+				<constant_power_12_reac>+0 VAr</constant_power_12_reac>
 				<constant_current_1>+0+0i A</constant_current_1>
 				<constant_current_2>+0+0i A</constant_current_2>
 				<constant_current_12>+0+0j A</constant_current_12>
@@ -2658,20 +2659,20 @@
 				<constant_current_12_reac>+0 A</constant_current_12_reac>
 				<constant_impedance_1>+0+0i Ohm</constant_impedance_1>
 				<constant_impedance_2>+0+0i Ohm</constant_impedance_2>
-				<constant_impedance_12>+0+0j Ohm</constant_impedance_12>
+				<constant_impedance_12>+91.8247+30.1813j Ohm</constant_impedance_12>
 				<constant_impedance_1_real>+0 Ohm</constant_impedance_1_real>
 				<constant_impedance_2_real>+0 Ohm</constant_impedance_2_real>
-				<constant_impedance_12_real>+0 Ohm</constant_impedance_12_real>
+				<constant_impedance_12_real>+91.8247 Ohm</constant_impedance_12_real>
 				<constant_impedance_1_reac>+0 Ohm</constant_impedance_1_reac>
 				<constant_impedance_2_reac>+0 Ohm</constant_impedance_2_reac>
-				<constant_impedance_12_reac>+0 Ohm</constant_impedance_12_reac>
+				<constant_impedance_12_reac>+30.1813 Ohm</constant_impedance_12_reac>
 				<measured_voltage_1>+119.862+119.887d V</measured_voltage_1>
 				<measured_voltage_2>+119.862+119.887d V</measured_voltage_2>
-				<measured_voltage_12>+239.724+119.887d V</measured_voltage_12>
-				<indiv_measured_power_1>+297.959+18.1949d VA</indiv_measured_power_1>
-				<indiv_measured_power_2>+297.959+18.1949d VA</indiv_measured_power_2>
+				<measured_voltage_12>+239.725+119.887d V</measured_voltage_12>
+				<indiv_measured_power_1>+297.276+18.1949d VA</indiv_measured_power_1>
+				<indiv_measured_power_2>+297.276+18.1949d VA</indiv_measured_power_2>
 				<indiv_measured_power_12>-0+0j VA</indiv_measured_power_12>
-				<measured_power>+595.918+18.1949d VA</measured_power>
+				<measured_power>+594.551+18.1949d VA</measured_power>
 				<base_power_1>+0 VA</base_power_1>
 				<base_power_2>+0 VA</base_power_2>
 				<base_power_12>+595.918 VA</base_power_12>
@@ -2690,16 +2691,16 @@
 				<power_fraction_2>+0 pu</power_fraction_2>
 				<current_fraction_2>+0 pu</current_fraction_2>
 				<impedance_fraction_2>+0 pu</impedance_fraction_2>
-				<power_fraction_12>+1 pu</power_fraction_12>
+				<power_fraction_12>+0 pu</power_fraction_12>
 				<current_fraction_12>+0 pu</current_fraction_12>
-				<impedance_fraction_12>+0 pu</impedance_fraction_12>
+				<impedance_fraction_12>+1 pu</impedance_fraction_12>
 				<bustype>PQ</bustype>
 				<busflags>HASSOURCE</busflags>
 				<maximum_voltage_error>+0.00012 V</maximum_voltage_error>
 				<voltage_1>+119.862+119.887d V</voltage_1>
 				<voltage_2>+119.862+119.887d V</voltage_2>
 				<voltage_N>+0+0d V</voltage_N>
-				<voltage_12>+239.724+119.887d V</voltage_12>
+				<voltage_12>+239.725+119.887d V</voltage_12>
 				<voltage_1N>+119.862+119.887d V</voltage_1N>
 				<voltage_2N>+119.862+119.887d V</voltage_2N>
 				<prerotated_current_1>+0+0i A</prerotated_current_1>
@@ -2723,10 +2724,10 @@
 				<current_12>+0+0i A</current_12>
 				<power_1>+0+0i VA</power_1>
 				<power_2>+0+0i VA</power_2>
-				<power_12>+566.122+186.075i VA</power_12>
+				<power_12>+0+0i VA</power_12>
 				<shunt_1>+0+0i S</shunt_1>
 				<shunt_2>+0+0i S</shunt_2>
-				<shunt_12>+0+0i S</shunt_12>
+				<shunt_12>+0.00982851-0.00323048i S</shunt_12>
 				<house_present>FALSE</house_present>
 				<Norton_dynamic>FALSE</Norton_dynamic>
 				<Norton_dynamic_child>FALSE</Norton_dynamic_child>
@@ -2774,13 +2775,13 @@
 				<load_priority>DISCRETIONARY</load_priority>
 				<constant_power_1>+0+0i VA</constant_power_1>
 				<constant_power_2>+0+0i VA</constant_power_2>
-				<constant_power_12>+183.887+60.4407j VA</constant_power_12>
+				<constant_power_12>+0+0j VA</constant_power_12>
 				<constant_power_1_real>+0 W</constant_power_1_real>
 				<constant_power_2_real>+0 W</constant_power_2_real>
-				<constant_power_12_real>+183.887 W</constant_power_12_real>
+				<constant_power_12_real>+0 W</constant_power_12_real>
 				<constant_power_1_reac>+0 VAr</constant_power_1_reac>
 				<constant_power_2_reac>+0 VAr</constant_power_2_reac>
-				<constant_power_12_reac>+60.4407 VAr</constant_power_12_reac>
+				<constant_power_12_reac>+0 VAr</constant_power_12_reac>
 				<constant_current_1>+0+0i A</constant_current_1>
 				<constant_current_2>+0+0i A</constant_current_2>
 				<constant_current_12>+0+0j A</constant_current_12>
@@ -2792,20 +2793,20 @@
 				<constant_current_12_reac>+0 A</constant_current_12_reac>
 				<constant_impedance_1>+0+0i Ohm</constant_impedance_1>
 				<constant_impedance_2>+0+0i Ohm</constant_impedance_2>
-				<constant_impedance_12>+0+0j Ohm</constant_impedance_12>
+				<constant_impedance_12>+282.695+92.9175j Ohm</constant_impedance_12>
 				<constant_impedance_1_real>+0 Ohm</constant_impedance_1_real>
 				<constant_impedance_2_real>+0 Ohm</constant_impedance_2_real>
-				<constant_impedance_12_real>+0 Ohm</constant_impedance_12_real>
+				<constant_impedance_12_real>+282.695 Ohm</constant_impedance_12_real>
 				<constant_impedance_1_reac>+0 Ohm</constant_impedance_1_reac>
 				<constant_impedance_2_reac>+0 Ohm</constant_impedance_2_reac>
-				<constant_impedance_12_reac>+0 Ohm</constant_impedance_12_reac>
+				<constant_impedance_12_reac>+92.9175 Ohm</constant_impedance_12_reac>
 				<measured_voltage_1>+119.862+119.887d V</measured_voltage_1>
 				<measured_voltage_2>+119.862+119.887d V</measured_voltage_2>
-				<measured_voltage_12>+239.724+119.887d V</measured_voltage_12>
-				<indiv_measured_power_1>+96.7826+18.1949d VA</indiv_measured_power_1>
-				<indiv_measured_power_2>+96.7826+18.1949d VA</indiv_measured_power_2>
+				<measured_voltage_12>+239.725+119.887d V</measured_voltage_12>
+				<indiv_measured_power_1>+96.5606+18.1949d VA</indiv_measured_power_1>
+				<indiv_measured_power_2>+96.5606+18.1949d VA</indiv_measured_power_2>
 				<indiv_measured_power_12>-0+0j VA</indiv_measured_power_12>
-				<measured_power>+193.565+18.1949d VA</measured_power>
+				<measured_power>+193.121+18.1949d VA</measured_power>
 				<base_power_1>+0 VA</base_power_1>
 				<base_power_2>+0 VA</base_power_2>
 				<base_power_12>+193.565 VA</base_power_12>
@@ -2824,16 +2825,16 @@
 				<power_fraction_2>+0 pu</power_fraction_2>
 				<current_fraction_2>+0 pu</current_fraction_2>
 				<impedance_fraction_2>+0 pu</impedance_fraction_2>
-				<power_fraction_12>+1 pu</power_fraction_12>
+				<power_fraction_12>+0 pu</power_fraction_12>
 				<current_fraction_12>+0 pu</current_fraction_12>
-				<impedance_fraction_12>+0 pu</impedance_fraction_12>
+				<impedance_fraction_12>+1 pu</impedance_fraction_12>
 				<bustype>PQ</bustype>
 				<busflags>HASSOURCE</busflags>
 				<maximum_voltage_error>+0.00012 V</maximum_voltage_error>
 				<voltage_1>+119.862+119.887d V</voltage_1>
 				<voltage_2>+119.862+119.887d V</voltage_2>
 				<voltage_N>+0+0d V</voltage_N>
-				<voltage_12>+239.724+119.887d V</voltage_12>
+				<voltage_12>+239.725+119.887d V</voltage_12>
 				<voltage_1N>+119.862+119.887d V</voltage_1N>
 				<voltage_2N>+119.862+119.887d V</voltage_2N>
 				<prerotated_current_1>+0+0i A</prerotated_current_1>
@@ -2857,10 +2858,10 @@
 				<current_12>+0+0i A</current_12>
 				<power_1>+0+0i VA</power_1>
 				<power_2>+0+0i VA</power_2>
-				<power_12>+183.887+60.4407i VA</power_12>
+				<power_12>+0+0i VA</power_12>
 				<shunt_1>+0+0i S</shunt_1>
 				<shunt_2>+0+0i S</shunt_2>
-				<shunt_12>+0+0i S</shunt_12>
+				<shunt_12>+0.00319248-0.00104932i S</shunt_12>
 				<house_present>FALSE</house_present>
 				<Norton_dynamic>FALSE</Norton_dynamic>
 				<Norton_dynamic_child>FALSE</Norton_dynamic_child>

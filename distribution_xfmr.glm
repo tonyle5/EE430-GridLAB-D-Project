@@ -1,4 +1,4 @@
-#ifndef NEW_TRANSFORMER
+#if NEW_TRANSFORMER==-1.0
 
 object transformer_configuration {
     name dist_xfmr;
@@ -11,9 +11,11 @@ object transformer_configuration {
     reactance 0.06;
 }
 
+#endif
 
-#else
+#if NEW_TRANSFORMER==1.0
 
+// Acme Electric WB015K01 15kVA transformer
 object transformer_configuration {
     name dist_xfmr;
     connect_type SINGLE_PHASE_CENTER_TAPPED;
@@ -26,6 +28,21 @@ object transformer_configuration {
     reactance 0.030;       // ~3.0% X (yields ~3.35% total impedance %Z)
 }
 
+#endif
+
+#if NEW_TRANSFORMER==0.0
+
+// Larson Electronics MT-DOE16-MV-2400V-10KVA-120.240V-N4X 10kVA transformer
+object transformer_configuration {
+    name dist_xfmr;
+    connect_type SINGLE_PHASE_CENTER_TAPPED;
+    power_rating 10.0;        // Total transformer rating in kVA
+    powerC_rating 10.0;       // Must match the connected phase (A, B, or C)
+    primary_voltage 2400.0;   // 2400 V primary
+    secondary_voltage 120.0;  // 120 V line-to-neutral (creates 120/240 V split-phase)
+    resistance 0.015;         // ~1.5% load loss in pu (based on 98.1% DOE efficiency)
+    reactance 0.05;           // Typical dry-type distribution reactance in pu
+}
 #endif
 
 // T-LINE: A B [C] (choose C)
